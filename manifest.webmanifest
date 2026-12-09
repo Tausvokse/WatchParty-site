@@ -1,8 +1,8 @@
 {
-  "name": "Кінозал",
-  "short_name": "Кінозал",
-  "lang": "uk",
-  "description": "Приватний кінозал для двох",
+  "name": "Screening Room",
+  "short_name": "Screening Room",
+  "lang": "en",
+  "description": "A private screening room for two",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

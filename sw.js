@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope)
 const cachePrefix = `watchparty-offline|${scope.pathname}|`
-const cacheName = `${cachePrefix}0d83725382ed3f4e`
+const cacheName = `${cachePrefix}df1208468056be96`
 const offlinePage = new URL('offline.html', scope).href
 const offlineResources = new Map([
   [new URL('offline.css', scope).href, 'style'],
